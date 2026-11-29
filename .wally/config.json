@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "readiness": "pending",
+  "gaps": [
+    "Deploy: no post-publish verify/acceptance criteria found (no health check or install-verification step).",
+    "Deploy: no rollback procedure found; PyPI uploads are irreversible and no rollback command exists.",
+    "Deploy: no runtime deployment target; this is a Python library released via PyPI publish (make publish).",
+    "IT: no explicit success_criteria for integration tests (make test-integration runs pytest -m integration).",
+    "IT: integration tests require network access; the IT target environment and platform credential acquisition are not documented in the reviewed files."
+  ],
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "",
+    "rollback": ""
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": ""
+  }
+}
