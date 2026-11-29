@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "",
+    "rollback": "",
+    "readiness": "pending",
+    "gaps": [
+      "No post-publish verification command or acceptance criteria found in the reviewed files; release.yml and the Makefile define no step that verifies a published release.",
+      "No rollback command or procedure found for the PyPI publish; no yank, revert, or version-withdrawal step is defined."
+    ]
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No explicit success criteria or acceptance judgment documented for integration tests; only the pytest command is defined.",
+      "No target environment defined for integration tests; the integration marker notes network access is required but no environment, host, or test configuration is provided.",
+      "No credential acquisition method documented for integration tests.",
+      "Integration tests are not executed in CI: ci.yml and release.yml run 'make test' (pytest -m \"not integration\"), which excludes integration-marked tests."
+    ]
+  }
+}
