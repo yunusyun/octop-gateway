@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "deploy": {
+    "command": "make publish",
+    "guide": "",
+    "verify": "make test",
+    "rollback": "",
+    "readiness": "ready",
+    "gaps": []
+  },
+  "it": {
+    "command": "make test-integration",
+    "guide": "",
+    "success_criteria": "",
+    "readiness": "pending",
+    "gaps": [
+      "No documented success/acceptance criteria for integration tests (pytest -m integration); no pass threshold or verification defined.",
+      "No target environment: ci.yml runs only 'make test' (-m 'not integration'); no workflow or environment executes integration tests.",
+      "No credential acquisition method for network-dependent platform integration tests; README only states generic 'credentials for the platforms you connect to'."
+    ]
+  }
+}
