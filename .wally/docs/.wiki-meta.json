@@ -1,0 +1,463 @@
+{
+  "generator": "wally-codewiki",
+  "language": "zh-CN",
+  "workspaceMode": "single-repo",
+  "generatedAt": "2026-11-30T00:00:00Z",
+  "commitHash": "5f627f6ca3c686188ec6a720184a51a7e6a44d74",
+  "branch": "chore/wally-init-20261129-c89957",
+  "mode": "full",
+  "pageCount": 44,
+  "skippedHumanPages": [],
+  "driftWarnings": [],
+  "pageOrder": [
+    "INDEX.md",
+    "overview/system-architecture.md",
+    "overview/business-architecture.md",
+    "overview/callchain-panorama.md",
+    "overview/glossary.md",
+    "architecture/index.md",
+    "architecture/module-dep-matrix.md",
+    "architecture/core-engine.md",
+    "architecture/channel-adapters.md",
+    "architecture/manager-workers.md",
+    "architecture/media-and-transport.md",
+    "architecture/sdk-and-examples.md",
+    "integrations/index.md",
+    "integrations/topology-and-mapping.md",
+    "integrations/downstream/feishu-lark.md",
+    "integrations/downstream/wecom.md",
+    "integrations/downstream/dingtalk.md",
+    "integrations/downstream/qq-bot.md",
+    "integrations/downstream/weixin-ilink.md",
+    "integrations/downstream/telegram-bot-api.md",
+    "integrations/downstream/slack.md",
+    "integrations/downstream/whatsapp.md",
+    "integrations/downstream/yuanbao.md",
+    "integrations/downstream/discord.md",
+    "integrations/downstream/mqtt.md",
+    "integrations/downstream/xiaoyi.md",
+    "business/index.md",
+    "business/wf-inbound-processing.md",
+    "business/wf-group-admission.md",
+    "business/wf-proactive-push.md",
+    "business/domain-models/index.md",
+    "business/domain-models/message-models.md",
+    "business/domain-models/group-policy.md",
+    "contracts/api-reference.md",
+    "contracts/api/manager-api.md",
+    "contracts/api/channel-api.md",
+    "contracts/api/models-and-registration.md",
+    "contracts/error-codes.md",
+    "contracts/configuration.md",
+    "operations/dev-and-test.md",
+    "operations/deployment-and-runtime.md",
+    "operations/runbook-and-observability.md",
+    "operations/pitfalls-and-adr.md",
+    "operations/boundary.md"
+  ],
+  "fileToDocs": {
+    ".env.example": [
+      "contracts/configuration.md"
+    ],
+    ".github/workflows/ci.yml": [
+      "operations/dev-and-test.md"
+    ],
+    ".wally/config.json": [
+      "operations/deployment-and-runtime.md"
+    ],
+    ".wally/profiles/project.md": [
+      "operations/boundary.md"
+    ],
+    "AGENTS.md": [
+      "architecture/module-dep-matrix.md",
+      "operations/dev-and-test.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "Makefile": [
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md"
+    ],
+    "README.md": [
+      "architecture/sdk-and-examples.md",
+      "operations/boundary.md",
+      "overview/business-architecture.md"
+    ],
+    "docs/inbound-admission.md": [
+      "architecture/manager-workers.md",
+      "business/wf-group-admission.md",
+      "business/wf-proactive-push.md",
+      "contracts/api/channel-api.md",
+      "contracts/api/manager-api.md"
+    ],
+    "examples/all_channels.py": [
+      "architecture/sdk-and-examples.md"
+    ],
+    "examples/backends/octop_harness.py": [
+      "architecture/sdk-and-examples.md"
+    ],
+    "pyproject.toml": [
+      "contracts/configuration.md",
+      "operations/deployment-and-runtime.md",
+      "operations/dev-and-test.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/__init__.py": [
+      "architecture/index.md",
+      "architecture/sdk-and-examples.md",
+      "contracts/api-reference.md",
+      "contracts/api/models-and-registration.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/channel.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/manager-workers.md",
+      "architecture/module-dep-matrix.md",
+      "business/domain-models/group-policy.md",
+      "business/domain-models/message-models.md",
+      "business/index.md",
+      "business/wf-group-admission.md",
+      "business/wf-inbound-processing.md",
+      "business/wf-proactive-push.md",
+      "contracts/api-reference.md",
+      "contracts/api/channel-api.md",
+      "contracts/api/manager-api.md",
+      "contracts/api/models-and-registration.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/wecom.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/channels/__init__.py": [
+      "architecture/channel-adapters.md",
+      "architecture/index.md",
+      "architecture/module-dep-matrix.md",
+      "contracts/api-reference.md",
+      "contracts/api/models-and-registration.md",
+      "integrations/index.md",
+      "operations/boundary.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/business-architecture.md",
+      "overview/glossary.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/channels/dingtalk.py": [
+      "integrations/downstream/dingtalk.md"
+    ],
+    "src/octop_gateway/channels/discord.py": [
+      "architecture/channel-adapters.md",
+      "integrations/downstream/discord.md"
+    ],
+    "src/octop_gateway/channels/feishu.py": [
+      "architecture/channel-adapters.md",
+      "integrations/downstream/feishu-lark.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_gateway/channels/feishu_dedup.py": [
+      "architecture/media-and-transport.md",
+      "business/domain-models/index.md",
+      "contracts/configuration.md",
+      "integrations/downstream/feishu-lark.md",
+      "operations/deployment-and-runtime.md",
+      "operations/pitfalls-and-adr.md",
+      "operations/runbook-and-observability.md"
+    ],
+    "src/octop_gateway/channels/mqtt.py": [
+      "architecture/channel-adapters.md",
+      "integrations/downstream/mqtt.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_gateway/channels/qq/channel.py": [
+      "contracts/error-codes.md",
+      "integrations/downstream/qq-bot.md"
+    ],
+    "src/octop_gateway/channels/qq/login_qr.py": [
+      "integrations/downstream/qq-bot.md"
+    ],
+    "src/octop_gateway/channels/slack.py": [
+      "integrations/downstream/slack.md"
+    ],
+    "src/octop_gateway/channels/telegram/channel.py": [
+      "integrations/downstream/telegram-bot-api.md"
+    ],
+    "src/octop_gateway/channels/telegram/delivery.py": [
+      "integrations/downstream/telegram-bot-api.md"
+    ],
+    "src/octop_gateway/channels/telegram/interaction.py": [
+      "integrations/downstream/telegram-bot-api.md"
+    ],
+    "src/octop_gateway/channels/telegram/policy.py": [
+      "integrations/downstream/telegram-bot-api.md"
+    ],
+    "src/octop_gateway/channels/wecom.py": [
+      "integrations/downstream/wecom.md",
+      "integrations/index.md"
+    ],
+    "src/octop_gateway/channels/weixin/api.py": [
+      "integrations/downstream/weixin-ilink.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_gateway/channels/weixin/types.py": [
+      "business/domain-models/index.md",
+      "contracts/error-codes.md",
+      "integrations/downstream/weixin-ilink.md"
+    ],
+    "src/octop_gateway/channels/whatsapp.py": [
+      "integrations/downstream/whatsapp.md",
+      "integrations/topology-and-mapping.md"
+    ],
+    "src/octop_gateway/channels/xiaoyi/auth.py": [
+      "integrations/downstream/xiaoyi.md"
+    ],
+    "src/octop_gateway/channels/xiaoyi/channel.py": [
+      "integrations/downstream/xiaoyi.md"
+    ],
+    "src/octop_gateway/channels/xiaoyi/constants.py": [
+      "integrations/downstream/xiaoyi.md"
+    ],
+    "src/octop_gateway/channels/yuanbao/channel.py": [
+      "integrations/downstream/yuanbao.md"
+    ],
+    "src/octop_gateway/channels/yuanbao/constants.py": [
+      "integrations/downstream/yuanbao.md"
+    ],
+    "src/octop_gateway/channels/yuanbao/protocol.py": [
+      "integrations/downstream/yuanbao.md"
+    ],
+    "src/octop_gateway/constraints.py": [
+      "architecture/index.md",
+      "architecture/media-and-transport.md",
+      "contracts/api/channel-api.md",
+      "contracts/configuration.md"
+    ],
+    "src/octop_gateway/format_tables.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "architecture/media-and-transport.md",
+      "contracts/api/models-and-registration.md",
+      "integrations/downstream/dingtalk.md",
+      "integrations/downstream/qq-bot.md"
+    ],
+    "src/octop_gateway/group_context.py": [
+      "architecture/index.md",
+      "business/domain-models/group-policy.md",
+      "business/domain-models/index.md",
+      "business/index.md",
+      "business/wf-group-admission.md",
+      "contracts/configuration.md",
+      "contracts/error-codes.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_gateway/manager.py": [
+      "architecture/index.md",
+      "architecture/manager-workers.md",
+      "architecture/module-dep-matrix.md",
+      "business/index.md",
+      "business/wf-group-admission.md",
+      "business/wf-inbound-processing.md",
+      "business/wf-proactive-push.md",
+      "contracts/api-reference.md",
+      "contracts/api/manager-api.md",
+      "contracts/error-codes.md",
+      "operations/boundary.md",
+      "operations/deployment-and-runtime.md",
+      "operations/runbook-and-observability.md",
+      "overview/business-architecture.md",
+      "overview/callchain-panorama.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/media.py": [
+      "architecture/index.md",
+      "architecture/media-and-transport.md",
+      "contracts/api/channel-api.md",
+      "operations/deployment-and-runtime.md",
+      "overview/system-architecture.md"
+    ],
+    "src/octop_gateway/models.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "business/domain-models/group-policy.md",
+      "business/domain-models/index.md",
+      "business/domain-models/message-models.md",
+      "business/wf-inbound-processing.md",
+      "contracts/api/models-and-registration.md",
+      "operations/runbook-and-observability.md",
+      "overview/glossary.md"
+    ],
+    "src/octop_gateway/push_routing.py": [
+      "architecture/index.md",
+      "architecture/media-and-transport.md",
+      "business/index.md",
+      "business/wf-proactive-push.md",
+      "integrations/downstream/dingtalk.md",
+      "integrations/downstream/discord.md",
+      "integrations/downstream/feishu-lark.md",
+      "integrations/downstream/mqtt.md",
+      "integrations/downstream/slack.md",
+      "integrations/downstream/wecom.md",
+      "integrations/downstream/weixin-ilink.md",
+      "integrations/downstream/whatsapp.md",
+      "integrations/index.md",
+      "integrations/topology-and-mapping.md",
+      "operations/pitfalls-and-adr.md",
+      "overview/callchain-panorama.md"
+    ],
+    "src/octop_gateway/utils.py": [
+      "architecture/core-engine.md",
+      "architecture/index.md",
+      "business/domain-models/message-models.md",
+      "business/wf-inbound-processing.md",
+      "contracts/api/models-and-registration.md",
+      "contracts/error-codes.md",
+      "operations/pitfalls-and-adr.md"
+    ],
+    "tests/conftest.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_channel_registration.py": [
+      "operations/dev-and-test.md"
+    ],
+    "tests/test_manager.py": [
+      "operations/dev-and-test.md"
+    ]
+  },
+  "repoDeps": [],
+  "moduleTree": [
+    {
+      "page": "architecture/core-engine.md",
+      "sourcePaths": [
+        "src/octop_gateway/channel.py",
+        "src/octop_gateway/models.py",
+        "src/octop_gateway/utils.py"
+      ],
+      "dependsOn": [
+        "architecture/manager-workers.md"
+      ],
+      "usedBy": [
+        "architecture/channel-adapters.md",
+        "business/wf-inbound-processing.md"
+      ]
+    },
+    {
+      "page": "architecture/manager-workers.md",
+      "sourcePaths": [
+        "src/octop_gateway/manager.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "business/wf-inbound-processing.md",
+        "business/wf-proactive-push.md"
+      ]
+    },
+    {
+      "page": "architecture/channel-adapters.md",
+      "sourcePaths": [
+        "src/octop_gateway/channels/__init__.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "integrations/index.md",
+        "contracts/api-reference.md"
+      ]
+    },
+    {
+      "page": "architecture/media-and-transport.md",
+      "sourcePaths": [
+        "src/octop_gateway/media.py",
+        "src/octop_gateway/push_routing.py",
+        "src/octop_gateway/constraints.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/feishu-lark.md",
+        "business/wf-proactive-push.md"
+      ]
+    },
+    {
+      "page": "business/wf-group-admission.md",
+      "sourcePaths": [
+        "src/octop_gateway/group_context.py"
+      ],
+      "dependsOn": [
+        "architecture/core-engine.md"
+      ],
+      "usedBy": [
+        "business/domain-models/group-policy.md",
+        "contracts/configuration.md"
+      ]
+    },
+    {
+      "page": "integrations/topology-and-mapping.md",
+      "sourcePaths": [
+        "src/octop_gateway/channel.py",
+        "src/octop_gateway/push_routing.py"
+      ],
+      "dependsOn": [
+        "contracts/api-reference.md"
+      ],
+      "usedBy": [
+        "integrations/downstream/feishu-lark.md",
+        "integrations/downstream/weixin-ilink.md"
+      ]
+    },
+    {
+      "page": "contracts/configuration.md",
+      "sourcePaths": [
+        "src/octop_gateway/channels/feishu_dedup.py",
+        "src/octop_gateway/constraints.py"
+      ],
+      "dependsOn": [
+        "overview/system-architecture.md"
+      ],
+      "usedBy": [
+        "operations/deployment-and-runtime.md",
+        "business/domain-models/group-policy.md"
+      ]
+    }
+  ],
+  "externalPages": {
+    "paths": [
+      "apis/index.md",
+      "apis/_template.md",
+      "sqls/README.md",
+      "unittest/unittest.md",
+      "integration_test/integration_test.md",
+      "devops/env.md",
+      "devops/test-env-deploy.md"
+    ],
+    "reason": "与 SOP 共用 .wally/docs/，由 wally-init 维护的现有权威文档；只链接、不复制正文、不自动改写为 codewiki 模板，G1 的 pageOrder/pageCount 只统计 codewiki 管理页"
+  },
+  "verification": {
+    "passed": true,
+    "unresolvedRefs": 0,
+    "truncatedPages": 0,
+    "duplicatePairs": 0,
+    "gates": {
+      "G1_header_human_and_meta": "PASS",
+      "G2_coverage_and_contracts": "PASS",
+      "G3_closure_and_anchoring": "PASS",
+      "G4_depth_dedup_and_lang": "PASS",
+      "G5_mermaid_safety": "PASS"
+    }
+  }
+}
